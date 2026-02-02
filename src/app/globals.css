@@ -1,60 +1,66 @@
+@font-face {
+  font-family: 'Codepotro Abu Sayed';
+  src: url('/Codepotro Abu Sayed.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Li Shadhinata';
+  src: url('/Li Shadhinata 2.0 Unicode.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    --background: 220 53% 93%;
-    --foreground: 221 40% 20%;
-    --card: 220 53% 98%;
-    --card-foreground: 221 40% 20%;
-    --popover: 220 53% 98%;
-    --popover-foreground: 221 40% 20%;
-    --primary: 221 71% 60%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 221 50% 85%;
-    --secondary-foreground: 221 40% 20%;
-    --muted: 221 50% 85%;
-    --muted-foreground: 221 40% 40%;
-    --accent: 271 76% 54%;
-    --accent-foreground: 0 0% 100%;
-    --destructive: 0 84.2% 60.2%;
+    --background: 120 60% 15%; /* Dark Green */
+    --foreground: 0 0% 98%; /* White */
+    --card: 120 60% 20%;
+    --card-foreground: 0 0% 98%;
+    --popover: 120 60% 10%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 120 65% 40%; /* Brighter Green */
+    --primary-foreground: 0 0% 98%;
+    --secondary: 120 50% 25%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 120 50% 25%;
+    --muted-foreground: 120 30% 75%;
+    --accent: 0 72% 51%; /* Red */
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 72% 51%; /* Red */
     --destructive-foreground: 0 0% 98%;
-    --border: 221 50% 80%;
-    --input: 221 50% 88%;
-    --ring: 221 71% 60%;
-    --chart-1: 221 71% 60%;
-    --chart-2: 271 76% 54%;
-    --chart-3: 197 37% 24%;
-    --chart-4: 43 74% 66%;
-    --chart-5: 27 87% 67%;
+    --border: 120 60% 25%;
+    --input: 120 60% 25%;
+    --ring: 120 65% 45%;
     --radius: 0.5rem;
   }
   .dark {
-    --background: 221 40% 10%;
-    --foreground: 220 53% 93%;
-    --card: 221 40% 12%;
-    --card-foreground: 220 53% 93%;
-    --popover: 221 40% 12%;
-    --popover-foreground: 220 53% 93%;
-    --primary: 221 71% 60%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 221 40% 20%;
-    --secondary-foreground: 220 53% 93%;
-    --muted: 221 40% 20%;
-    --muted-foreground: 220 53% 70%;
-    --accent: 271 76% 64%;
-    --accent-foreground: 0 0% 100%;
+    --background: 120 60% 15%;
+    --foreground: 0 0% 98%;
+    --card: 120 60% 20%;
+    --card-foreground: 0 0% 98%;
+    --popover: 120 60% 10%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 120 65% 40%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 120 50% 25%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 120 50% 25%;
+    --muted-foreground: 120 30% 75%;
+    --accent: 0 72% 51%;
+    --accent-foreground: 0 0% 98%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 221 40% 25%;
-    --input: 221 40% 25%;
-    --ring: 221 71% 70%;
-    --chart-1: 221 71% 60%;
-    --chart-2: 271 76% 64%;
-    --chart-3: 30 80% 55%;
-    --chart-4: 280 65% 60%;
-    --chart-5: 340 75% 55%;
+    --border: 120 60% 25%;
+    --input: 120 60% 25%;
+    --ring: 120 65% 45%;
   }
 }
 
